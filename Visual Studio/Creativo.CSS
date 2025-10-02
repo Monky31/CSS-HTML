@@ -1,0 +1,78 @@
+/* ===================================== */
+/* ESTILOS DE LA TARJETA DE PERFIL (Creativo.CSS) */
+/* ===================================== */
+
+/* Estilos globales y reseteo suave */
+body {
+  display: flex; /* Usamos flexbox para centrar la tarjeta */
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background-color: #f0f2f5; /* Fondo de la página en gris claro */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fuente moderna */
+}
+
+/* --- TARJETA PRINCIPAL --- */
+.tarjeta-perfil {
+  width: 300px;
+  background-color: white;
+  padding: 30px;
+  border-radius: 15px; /* Bordes suaves */
+  text-align: center;
+  /* Sombreado elegante y sutil */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  /* Pequeño efecto 3D al pasar el ratón */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+/* --- IMAGEN DE PERFIL --- */
+.imagen-contenedor {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 20px auto;
+  border-radius: 50%; /* Contenedor perfectamente circular */
+  overflow: hidden; /* Asegura que la imagen no se salga */
+  border: 4px solid #007bff; /* Borde de color primario alrededor de la foto */
+  box-shadow: 0 0 0 5px rgba(0, 123, 255, 0.2); /* Sombra sutil de anillo */
+}
+
+.imagen-contenedor img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Asegura que la imagen cubra el área sin distorsionarse */
+}
+
+/* --- TEXTOS --- */
+.nombre {
+  margin: 10px 0 5px 0;
+  font-size: 1.8em; /* Nombre más grande */
+  color: #333; /* Color oscuro */
+  letter-spacing: -0.5px; /* Ajuste para un look moderno */
+}
+
+.titulo {
+  margin: 0 0 15px 0;
+  font-size: 1em;
+  color: #007bff; /* Título en el color principal */
+  font-weight: 600;
+  text-transform: uppercase; /* Mayúsculas para el título */
+  letter-spacing: 1px;
+}
+
+.descripcion {
+  font-size: 0.9em;
+  color: #666;
+  margin: 0 0 25px 0;
+  line-height: 1.6; /* Mejor legibilidad */
+}
+
+.boton-contacto:hover {
+  background-color: #0056b3; /* Azul más oscuro al pasar el ratón */
+  transform: translateY(-2px); /* Un leve levantamiento al interactuar */
+}
+
+.boton-contacto:active {
+  transform: translateY(0); /* Vuelve a su posición al hacer clic */
+}
